@@ -141,7 +141,7 @@ partial void OnSelectedCalendarItemChanged(string value)
 		if (!string.IsNullOrEmpty(selectedCalendar))
 		{
 			WeakReferenceMessenger.Default.Send(new CloseCalendarPickerMessage(string.Empty));
-			Application.Current.MainPage.DisplayAlert("Calendar registration successful", $"The event was successfully added to calendar '{selectedCalendar}'!", "OK");
+			Application.Current.MainPage.DisplayAlertAsync("Calendar registration successful", $"The event was successfully added to calendar '{selectedCalendar}'!", "OK");
 		}
 	}
    ```
